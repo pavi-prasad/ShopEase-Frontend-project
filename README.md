@@ -58,22 +58,22 @@ Open the local URL printed in your terminal (commonly `http://localhost:5173`).
 #### Home Page
 Displays the responsive navigation bar, hero section, and featured products grid.
 
-![ShopEase Home Page](screenshots/Screenshot%202026-12-07%20104557_2.jpg)
+![ShopEase Home Page](screenshots/Screenshot%202026-12-07%20104557.png)
 
 #### Product Listing (Light Mode)
 Displays products fetched from FakeStoreAPI with category filters, sorting options, ratings, and quick actions.
 
-![ShopEase Products Light Mode](screenshots/Screenshot%202026-12-07%20104617_2.jpg)
+![ShopEase Products Light Mode](screenshots/Screenshot%202026-12-07%20104617.png)
 
 #### User Login Page
 Local authentication login form with validation and navigation to registration.
 
-![ShopEase Login Page](screenshots/Screenshot%202026-12-07%20104639_2.png)
+![ShopEase Login Page](screenshots/Screenshot%202026-12-07%20104639.png)
 
 #### User Registration Page
 Local registration form capturing name, email, password, and password confirmation.
 
-![ShopEase Register Page](screenshots/Screenshot%202026-12-07%20104650_2.png)
+![ShopEase Register Page](screenshots/Screenshot%202026-12-07%20104650.png)
 
 ---
 
@@ -82,17 +82,17 @@ Local registration form capturing name, email, password, and password confirmati
 #### Product Listing with Search, Filter & Sort (Dark Mode)
 Full dark theme product listing showing logged-in user state, live search bar, category filters, and price sorting.
 
-![ShopEase Products Dark Mode](screenshots/Screenshot%202026-12-07%20104737_2.jpg)
+![ShopEase Products Dark Mode](screenshots/Screenshot%202026-12-07%20104737.png)
 
 #### Shopping Cart (Dark Mode)
 Displays added cart items, quantity increment/decrement controls, individual item subtotals, and the overall order summary.
 
-![ShopEase Shopping Cart Dark Mode](screenshots/Screenshot%202026-12-07%20104751_2.png)
+![ShopEase Shopping Cart Dark Mode](screenshots/Screenshot%202026-12-07%20104751.png)
 
 #### Checkout Page (Dark Mode)
 Protected checkout route collecting customer delivery details alongside the final order summary.
 
-![ShopEase Checkout Dark Mode](screenshots/Screenshot%202026-12-07%20104805_2.png)
+![ShopEase Checkout Dark Mode](screenshots/Screenshot%202026-12-07%20104805.png)
 
 ## Available Scripts
 
@@ -109,13 +109,13 @@ Protected checkout route collecting customer delivery details alongside the fina
 e-commerce-website/
 ├── index.html
 ├── screenshots/
-│   ├── Screenshot 2026-12-07 104557_2.jpg
-│   ├── Screenshot 2026-12-07 104617_2.jpg
-│   ├── Screenshot 2026-12-07 104639_2.png
-│   ├── Screenshot 2026-12-07 104650_2.png
-│   ├── Screenshot 2026-12-07 104737_2.jpg
-│   ├── Screenshot 2026-12-07 104751_2.png
-│   └── Screenshot 2026-12-07 104805_2.png
+│   ├── Screenshot 2026-12-07 104557.png
+│   ├── Screenshot 2026-12-07 104617.png
+│   ├── Screenshot 2026-12-07 104639.png
+│   ├── Screenshot 2026-12-07 104650.png
+│   ├── Screenshot 2026-12-07 104737.png
+│   ├── Screenshot 2026-12-07 104751.png
+│   └── Screenshot 2026-12-07 104805.png
 ├── src/
 │   ├── components/
 │   ├── contexts/
@@ -149,15 +149,11 @@ The generated build is placed in the `dist/` directory.
 ## Author
 
 **Pavi Prasad**
-````[cite: 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+````[cite: 19]
 
-Make sure these exact 7 files are inside your `screenshots/` folder so every link renders on GitHub:
-* `Screenshot 2026-12-07 104557_2.jpg`
-* `Screenshot 2026-12-07 104617_2.jpg`
-* `Screenshot 2026-12-07 104639_2.png`
-* `Screenshot 2026-12-07 104650_2.png`
-* `Screenshot 2026-12-07 104737_2.jpg`
-* `Screenshot 2026-12-07 104751_2.png`
-* `Screenshot 2026-12-07 104805_2.png`[cite: 12, 13, 14, 15, 16, 17, 18]
+### How to Apply & Verify
+1. Paste this into `README.md` and commit/push it to `main` (or edit `README.md` directly on GitHub).
+2. Return to the main `ShopEase-Frontend_project` repository page and scroll to the rendered `README` section.
+3. Confirm all 7 images render visibly without broken-image icons.
 
-<FollowUp label="Want me to generate a downloadable README.md file with these 7 screenshots?" query="Yes, generate a downloadable README.md file with these 7 updated screenshots."/>
+<FollowUp label="Want the Git commands to commit and push this updated README.md?" query="Yes, give me the Git commands to commit and push this updated README.md to main."/>
