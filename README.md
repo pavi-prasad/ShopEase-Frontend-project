@@ -58,46 +58,41 @@ Open the local URL printed in your terminal (commonly `http://localhost:5173`).
 #### Home Page
 Displays the responsive navigation bar, hero section, and featured products grid.
 
-![ShopEase Home Page](screenshots/Screenshot%202026-12-07%20104557.jpg)
+![ShopEase Home Page](screenshots/Screenshot%202026-12-07%20104557_2.jpg)
 
 #### Product Listing (Light Mode)
 Displays products fetched from FakeStoreAPI with category filters, sorting options, ratings, and quick actions.
 
-![ShopEase Products Light Mode](screenshots/Screenshot%202026-12-07%20104617.jpg)
+![ShopEase Products Light Mode](screenshots/Screenshot%202026-12-07%20104617_2.jpg)
 
 #### User Login Page
 Local authentication login form with validation and navigation to registration.
 
-![ShopEase Login Page](screenshots/Screenshot%202026-12-07%20104639.png)
+![ShopEase Login Page](screenshots/Screenshot%202026-12-07%20104639_2.png)
 
 #### User Registration Page
 Local registration form capturing name, email, password, and password confirmation.
 
-![ShopEase Register Page](screenshots/Screenshot%202026-12-07%20104650.png)
+![ShopEase Register Page](screenshots/Screenshot%202026-12-07%20104650_2.png)
 
 ---
 
 ### Dark Mode
 
-#### Product Catalog & Category Filters (Dark Mode)
-Dark theme view of the product catalog and category filter pills.
-
-![ShopEase Product Catalog Header Dark Mode](screenshots/Screenshot%202026-12-07%20104725.png)
-
 #### Product Listing with Search, Filter & Sort (Dark Mode)
 Full dark theme product listing showing logged-in user state, live search bar, category filters, and price sorting.
 
-![ShopEase Products Dark Mode](screenshots/Screenshot%202026-12-07%20104737.jpg)
+![ShopEase Products Dark Mode](screenshots/Screenshot%202026-12-07%20104737_2.jpg)
 
 #### Shopping Cart (Dark Mode)
 Displays added cart items, quantity increment/decrement controls, individual item subtotals, and the overall order summary.
 
-![ShopEase Shopping Cart Dark Mode](screenshots/Screenshot%202026-12-07%20104751.png)
+![ShopEase Shopping Cart Dark Mode](screenshots/Screenshot%202026-12-07%20104751_2.png)
 
 #### Checkout Page (Dark Mode)
 Protected checkout route collecting customer delivery details alongside the final order summary.
 
-![ShopEase Checkout Dark Mode](screenshots/Screenshot%202026-12-07%20104805.png)
+![ShopEase Checkout Dark Mode](screenshots/Screenshot%202026-12-07%20104805_2.png)
 
 ## Available Scripts
 
@@ -114,14 +109,13 @@ Protected checkout route collecting customer delivery details alongside the fina
 e-commerce-website/
 ├── index.html
 ├── screenshots/
-│   ├── Screenshot 2026-12-07 104557.jpg
-│   ├── Screenshot 2026-12-07 104617.jpg
-│   ├── Screenshot 2026-12-07 104639.png
-│   ├── Screenshot 2026-12-07 104650.png
-│   ├── Screenshot 2026-12-07 104725.png
-│   ├── Screenshot 2026-12-07 104737.jpg
-│   ├── Screenshot 2026-12-07 104751.png
-│   └── Screenshot 2026-12-07 104805.png
+│   ├── Screenshot 2026-12-07 104557_2.jpg
+│   ├── Screenshot 2026-12-07 104617_2.jpg
+│   ├── Screenshot 2026-12-07 104639_2.png
+│   ├── Screenshot 2026-12-07 104650_2.png
+│   ├── Screenshot 2026-12-07 104737_2.jpg
+│   ├── Screenshot 2026-12-07 104751_2.png
+│   └── Screenshot 2026-12-07 104805_2.png
 ├── src/
 │   ├── components/
 │   ├── contexts/
@@ -155,4 +149,15 @@ The generated build is placed in the `dist/` directory.
 ## Author
 
 **Pavi Prasad**
-````[cite: 3, 4, 5, 6, 7, 8, 9, 10, 11]
+````[cite: 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+
+Make sure these exact 7 files are inside your `screenshots/` folder so every link renders on GitHub:
+* `Screenshot 2026-12-07 104557_2.jpg`
+* `Screenshot 2026-12-07 104617_2.jpg`
+* `Screenshot 2026-12-07 104639_2.png`
+* `Screenshot 2026-12-07 104650_2.png`
+* `Screenshot 2026-12-07 104737_2.jpg`
+* `Screenshot 2026-12-07 104751_2.png`
+* `Screenshot 2026-12-07 104805_2.png`[cite: 12, 13, 14, 15, 16, 17, 18]
+
+<FollowUp label="Want me to generate a downloadable README.md file with these 7 screenshots?" query="Yes, generate a downloadable README.md file with these 7 updated screenshots."/>
