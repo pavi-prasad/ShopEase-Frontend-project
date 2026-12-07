@@ -151,9 +151,4 @@ The generated build is placed in the `dist/` directory.
 **Pavi Prasad**
 ````[cite: 19]
 
-### How to Apply & Verify
-1. Paste this into `README.md` and commit/push it to `main` (or edit `README.md` directly on GitHub).
-2. Return to the main `ShopEase-Frontend_project` repository page and scroll to the rendered `README` section.
-3. Confirm all 7 images render visibly without broken-image icons.
 
-<FollowUp label="Want the Git commands to commit and push this updated README.md?" query="Yes, give me the Git commands to commit and push this updated README.md to main."/>
