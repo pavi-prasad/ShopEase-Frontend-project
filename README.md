@@ -31,11 +31,11 @@ A modern, responsive frontend e-commerce website built with **React**, **Vite**,
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/pavi-prasad/ShopEase-Frontend-project.git
 cd e-commerce-website
 ```
 
-Replace `https://github.com/pavi-prasad/ShopEase-Frontend-project.git` with your GitHub repository URL.
+
 
 ### 2. Install dependencies
 
